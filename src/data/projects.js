@@ -1,7 +1,46 @@
+import { assetUrl } from './ongyeol'
+import { selectedVideos } from './jewelryShorts'
+
 // 확인된 작업만 등록합니다. 교육 결과물과 향후 팀 프로젝트는 완성 후 같은 필드로 추가합니다.
 // image는 실제 자료 확인 후 BASE_URL을 반영한 경로로 지정합니다.
 export const projects = [
- {id:'jewelry-shorts',href:'#/work/jewelry-shorts',number:'01',title:'Jewelry Short-form Contents',subtitle:'주얼리 숏폼 콘텐츠 제작 · Shooting & Editing',description:'주얼리 숏폼 제작 아르바이트 · 약 20~30초 영상 촬영, 컷 편집, 자막 및 배경음악 삽입',category:'JEWELRY SHORT-FORM',status:'대표 영상 5편',year:null,technologies:['Adobe Premiere Pro'],image:`${import.meta.env.BASE_URL}projects/jewelry-shorts/ootd-zip.jpg`,imageWidth:1080,imageHeight:1920,imageLayout:'portrait',imageAlt:'OOTD 모음 ZIP 실제 영상 포스터 — 주얼리 목걸이 클로즈업과 영상 제목',placeholder:'Jewelry shorts',tone:'film'},
+ {id:'jewelry-shorts',href:'#/work/jewelry-shorts',number:'01',title:'Jewelry Short-form Contents',subtitle:'주얼리 숏폼 콘텐츠 제작 · Shooting & Editing',description:'주얼리 숏폼 제작 아르바이트 · 약 20~30초 영상 촬영, 컷 편집, 자막 및 배경음악 삽입',category:'JEWELRY SHORT-FORM',status:`대표 영상 ${selectedVideos.length}편`,year:null,technologies:['Adobe Premiere Pro'],image:`${import.meta.env.BASE_URL}projects/jewelry-shorts/cover.jpg`,imageWidth:1080,imageHeight:608,imageAlt:'다이아세트로하면3배더예뻐의 목걸이와 귀걸이 세트',tone:'film'},
+ {
+   id: 'humane',
+   number: '02',
+   title: 'HUMANE',
+   category: 'VIDEO EDITING',
+   subtitle: '생성형 AI 공익광고 캠페인 · 5인 팀 프로젝트',
+   description: '롱폼과 숏폼 영상의 전체 편집을 전담했습니다.',
+   technologies: ['Adobe Premiere Pro 2023'],
+   tone: 'film',
+   image: `${import.meta.env.BASE_URL}projects/humane/cover.jpg`,
+   imageWidth: 1600,
+   imageHeight: 900,
+   imageAlt: '휴마네 백화점 입구 앞에 선 주인공',
+   href: '#/work/humane',
+ },
+ {
+   id: 'ongyeol',
+   number: '03',
+   title: 'ONGYEOL — Brand Film',
+   subtitle: '스킨케어 브랜드 소개 영상 · 팀 프로젝트',
+   description: '자연에서 찾고, 과학으로 완성하다. 브랜드 필름 편집을 맡고 이미지 제작과 장면 구성 검토에 참여했습니다.',
+   category: 'BRAND FILM',
+   technologies: [],
+   tone: 'film',
+   image: assetUrl('cover-mulberry.png'),
+   imageWidth: 1536,
+   imageHeight: 1024,
+   imageAlt: '투명한 받침대 위에 진열된 온결의 연보라색 오디 스킨케어 제품 5종',
+   href: '#/work/ongyeol',
+ },
+]
+
+export const upcomingProjects = [
+ { id: 'travel-vlog', title: 'Travel Vlog', status: '제작 중' },
+]
+
+export const unlistedProjects = [
  {id:'ai-film',href:'#/work/tree-interview',number:'02',title:'나무의 구직 인터뷰',subtitle:'AI Short Film · Planning & Editing',description:'AI 영상 공모전 제출 완료 · 포트폴리오용 최종 수정본 준비 중',category:'AI SHORT FILM',status:'포트폴리오용 수정 진행 중',year:null,technologies:[],image:null,imageAlt:'나무의 구직 인터뷰 실제 영상 스틸',placeholder:'Film still',tone:'film'},
- {id:'ongyeol',href:'#/work/ongyeol',number:'03',title:'ONGYEOL',subtitle:'Brand Film & Team Project',description:'브랜드 영상 및 AI 콘텐츠 제작을 진행 중인 팀 프로젝트',category:'BRAND FILM',status:'팀 프로젝트 진행 중',year:null,technologies:[],image:null,imageAlt:'ONGYEOL 실제 프로젝트 이미지',placeholder:'Brand film · In progress',tone:'film'},
 ]
