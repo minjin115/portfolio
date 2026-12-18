@@ -12,12 +12,14 @@ import Ongyeol from './pages/Ongyeol'
 import TreeInterview from './pages/TreeInterview'
 import JewelryShorts from './pages/JewelryShorts'
 import Humane from './pages/Humane'
+import GunsanVlog from './pages/GunsanVlog'
 
 const workPages = {
   '#/work/jewelry-shorts': { Page: JewelryShorts, title: 'Jewelry Short-form Contents', id: 'jewelry-shorts-title' },
   '#/work/humane': { Page: Humane, title: 'HUMANE', id: 'humane-title' },
   '#/work/tree-interview': { Page: TreeInterview, title: '나무의 구직 인터뷰', id: 'tree-interview-title' },
   '#/work/ongyeol': { Page: Ongyeol, title: 'ONGYEOL', id: 'ongyeol-title' },
+  '#/work/gunsan-vlog': { Page: GunsanVlog, title: 'Gunsan Travel Vlog', id: 'gunsan-title' },
 }
 
 function Portfolio() {

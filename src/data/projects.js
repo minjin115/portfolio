@@ -35,10 +35,21 @@ export const projects = [
    imageAlt: '투명한 받침대 위에 진열된 온결의 연보라색 오디 스킨케어 제품 5종',
    href: '#/work/ongyeol',
  },
-]
-
-export const upcomingProjects = [
- { id: 'travel-vlog', title: 'Travel Vlog', status: '제작 중' },
+ {
+   id: 'gunsan-vlog',
+   number: '04',
+   title: 'Gunsan Travel Vlog',
+   subtitle: '군산 1박 2일 브이로그 · Personal Project',
+   description: '직접 촬영한 군산 여행 영상을 감성적인 브이로그로 구성한 개인 영상편집 프로젝트',
+   category: 'TRAVEL VLOG',
+   technologies: ['Adobe Premiere Pro'],
+   tone: 'film',
+   image: `${import.meta.env.BASE_URL}projects/gunsan-vlog/cover.jpg`,
+   imageWidth: 1600,
+   imageHeight: 900,
+   imageAlt: '군산 여행 풍경',
+   href: '#/work/gunsan-vlog',
+ },
 ]
 
 export const unlistedProjects = [

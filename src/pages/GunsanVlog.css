@@ -1,0 +1,9 @@
+﻿.gunsan .gunsan-player { margin:36px auto clamp(64px,7vw,96px); }
+.gunsan-player iframe { display:block; width:100%; height:auto; aspect-ratio:16/9; border:0; background:var(--ink); }
+.gunsan .js-overview p { margin-top:20px; }
+.gunsan ol { margin:0; padding:0; line-height:1.6; }
+.gunsan-stills { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:56px; }
+.gunsan-stills img { width:100%; height:auto; }
+@media (max-width:768px) {
+  .gunsan-stills { grid-template-columns:1fr; }
+}
