@@ -1,0 +1,28 @@
+.humane { color:var(--ink); word-break:keep-all; overflow-wrap:anywhere; }
+.humane h1 { font-size:clamp(46px,8vw,108px); line-height:1.05; letter-spacing:-.065em; font-weight:550; margin-bottom:20px; }
+.humane h1 span { color:var(--sky); }
+.humane h2 { font-size:clamp(36px,4.5vw,64px); text-wrap:balance; }
+.humane h3 { font-size:clamp(18px,2vw,22px); font-weight:550; letter-spacing:-.035em; line-height:1.45; margin:28px 0 10px; }
+.humane p { font-size:14px; line-height:1.9; color:var(--muted); }
+.humane .eyebrow { font-size:10px; color:var(--deep); margin-bottom:16px; }
+.humane .hm-lead { font-size:clamp(18px,2vw,25px); line-height:1.6; letter-spacing:-.035em; color:var(--ink); margin-bottom:12px; }
+.hm-videos { display:grid; grid-template-columns:minmax(0,256fr) minmax(0,81fr); gap:clamp(20px,3vw,40px); margin:36px auto clamp(64px,7vw,96px); }
+.humane figure { margin:0; }
+.humane figure img { margin-top:32px; }
+.hm-videos iframe { display:block; border:0; width:100%; height:auto; background:var(--ink); }
+.humane figcaption { display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 12px; padding-top:14px; font-size:12px; line-height:1.6; color:var(--muted); font-variant-numeric:tabular-nums; }
+.humane figcaption a { color:var(--deep); font-weight:600; }
+.humane figcaption a:hover { text-decoration:underline; }
+.hm-notes { display:block; width:fit-content; padding-block:10px; color:var(--deep); font-size:14px; font-weight:600; text-decoration:underline; text-underline-offset:4px; }
+.hm-split { display:grid; grid-template-columns:2fr 3fr; gap:clamp(32px,6vw,88px); }
+.hm-step { border-top:1px solid #c8d8e7; padding:24px 0; display:grid; grid-template-columns:42px 1fr; }
+.hm-step > span { color:var(--deep); font-size:12px; padding-top:6px; }
+.hm-step h3 { margin-top:0; }
+.hm-step p { margin:0; }
+.hm-step:last-child { padding-bottom:0; }
+@media (max-width:768px) {
+  .hm-split, .hm-videos { grid-template-columns:minmax(0,1fr); }
+  .hm-videos { gap:36px; }
+  .hm-videos figure:last-child { width:min(100%,340px); justify-self:center; }
+  .hm-step { grid-template-columns:32px 1fr; }
+}
