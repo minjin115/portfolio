@@ -126,6 +126,7 @@ export default function QuietPlace() {
               </a>
             ))}
           </div>
+          <a className="round-link js-return" href="#work">Back to Works <span aria-hidden="true">↖</span></a>
         </div>
       </section>
     </main>

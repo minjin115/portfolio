@@ -16,6 +16,7 @@ export default function ProjectCard({ project }) {
             <span>{project.coverLabel}</span>
           </div>
         )}
+        {project.href && <span className="project-hint" aria-hidden="true">View Project ↗</span>}
       </div>
       <div className="project-info">
         <div>
