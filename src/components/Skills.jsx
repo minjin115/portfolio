@@ -20,7 +20,7 @@ export default function Skills() {
   return (
     <section id="skills" className="container section-space" data-reveal>
       <div className="section-heading">
-        <div><p className="eyebrow">03 / SKILLS & TOOLS</p><h2>A thoughtful<br /><em>toolkit.</em></h2></div>
+        <div><p className="eyebrow">04 / SKILLS & TOOLS</p><h2>A thoughtful<br /><em>toolkit.</em></h2></div>
         <p className="section-note">촬영과 편집으로 이야기를 구성하고,<br />콘텐츠의 표현을 넓히는 도구들.</p>
       </div>
       <div className="skill-groups">

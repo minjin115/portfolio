@@ -71,8 +71,8 @@ export default function Ongyeol() {
         <div>
           <h2>Project <em>Notes</em></h2>
           <div className="og-links">
-            <a href="https://app.notion.com/p/3e30916e207f80e28c9adf7a081caf41" target="_blank" rel="noreferrer">영상 기획안 ↗</a>
-            <a href="https://app.notion.com/p/3ea0916e207f80b4b712c7734121b69d" target="_blank" rel="noreferrer">작업 기록 ↗</a>
+            <a href="https://app.notion.com/p/3e30916e207f80e28c9adf7a081caf41" target="_blank" rel="noopener noreferrer">영상 기획안 ↗</a>
+            <a href="https://app.notion.com/p/3ea0916e207f80b4b712c7734121b69d" target="_blank" rel="noopener noreferrer">작업 기록 ↗</a>
           </div>
           <a className="round-link" href="#work">Back to Works <span aria-hidden="true">↖</span></a>
         </div>
